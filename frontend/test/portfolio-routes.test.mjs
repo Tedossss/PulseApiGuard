@@ -7,10 +7,11 @@ const dreamPage = readFileSync(new URL('../app/dream/page.tsx', import.meta.url)
 const dreamExperience = readFileSync(new URL('../app/dream/DreamEvidenceExperience.tsx', import.meta.url), 'utf8');
 const sitemap = readFileSync(new URL('../app/sitemap.ts', import.meta.url), 'utf8');
 
-test('the previous Sleep Observatory remains the root portfolio', () => {
-  assert.match(rootPage, /PortfolioExperience/);
-  assert.match(rootPage, /The Sleep Observatory/);
-  assert.doesNotMatch(rootPage, /DreamWorld/);
+test('the Remembered Street is served as the root portfolio', () => {
+  assert.match(rootPage, /DreamWorld/);
+  assert.match(rootPage, /The Remembered Street/);
+  assert.doesNotMatch(rootPage, /PortfolioExperience/);
+  assert.doesNotMatch(rootPage, /Observatory|Vivarium/i);
 });
 
 test('the Impeccable Dream Evidence Atlas is served at /dream without redirecting', () => {

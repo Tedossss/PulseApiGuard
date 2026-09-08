@@ -32,14 +32,16 @@ Visitors arrive from a shared link on desktop or mobile, often with limited time
 
 ## Brand Commitments
 
-- Preserve the current bright dreamcore world, its environmental imagery, project content, and exploratory tone.
+- Root the experience in daylight Dreamcore: one empty pastel neighborhood, huge blue sky, green hills, familiar civic details, and restrained surreal mistakes.
+- The neighborhood must be rendered as a continuous procedural 3D place; generated scene images may guide art direction but never sit behind or above the canvas.
+- Each of the six verified projects must have its own physical landmark whose form explains the system before its evidence opens.
 - The experience should feel authored, unusual, and memorable while remaining credible for professional evaluation.
 - Nazar Falach remains the public name; the role is full-stack engineer based in Poland.
 
 ## Evidence on Hand
 
 - Project records and verified links: `frontend/app/dreamworld/dreamData.ts`.
-- Existing dream environments: `frontend/public/assets/dreamworld/`.
+- Approved Dreamcore composition: `.impeccable/mocks/decision/dreamcore-remembered-street.webp` (reference only, not a shipped background layer).
 - Existing semantic experience, motion, and fallback implementation: `frontend/app/dreamworld/`.
 - Downloadable CV: `frontend/public/assets/nazar-falach-cv.pdf`.
 

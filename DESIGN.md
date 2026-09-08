@@ -1,275 +1,239 @@
 ---
-name: Dream Evidence Atlas
-description: Six production case files plotted across a full-bleed sticky dream atlas.
+name: The Remembered Street
+description: Six real systems become familiar houses along one strange daylight street.
 colors:
-  atlas-navy: "#06295b"
-  atlas-navy-deep: "#031a3a"
-  depth-navy: "#092d66"
-  active-blue: "#087ed2"
-  dream-sky: "#29a7ed"
-  case-paper: "#f4f0e7"
-  paper-depth: "#ded5c5"
-  depth-cream: "#fffcf3"
-  record-ink: "#20211f"
-  muted-ink: "#5b5d58"
-  incident-orange: "#ef5d32"
-  evidence-rule: "rgba(31, 45, 53, 0.2)"
-  focus-yellow: "#ffef92"
-  white: "#ffffff"
+  ink: "#123451"
+  ink-hover: "#275373"
+  ink-soft: "#3e5e71"
+  paper: "#fffaf0"
+  paper-deep: "#eee4d2"
+  sky: "#7fc5ee"
+  sky-light: "#bce5f4"
+  grass: "#83b95a"
+  grass-deep: "#4f863f"
+  grass-light: "#abd170"
+  lavender: "#9d9fc8"
+  peach: "#e9a183"
+  signal: "#f3bc58"
+  focus: "#fff08b"
+  line: "rgba(18, 52, 81, 0.28)"
+  shadow: "rgba(27, 52, 62, 0.26)"
+  parcel-colab: "#9fc5d8"
+  parcel-foundation: "#e7c772"
+  parcel-prime: "#c87e68"
+  parcel-bookshelf: "#b48fb2"
+  parcel-local-ai: "#87b9ad"
 typography:
   display:
-    fontFamily: "Instrument Serif, Georgia, serif"
-    fontSize: "clamp(4rem, 7vw, 6rem)"
-    fontWeight: 400
-    lineHeight: 0.88
-    letterSpacing: "-0.035em"
-  headline:
-    fontFamily: "Instrument Serif, Georgia, serif"
-    fontSize: "clamp(3.6rem, 6.5vw, 6rem)"
-    fontWeight: 400
+    fontFamily: "Barlow Condensed, sans-serif"
+    fontSize: "clamp(3.2rem, 6vw, 6rem)"
+    fontWeight: 600
     lineHeight: 0.9
     letterSpacing: "-0.035em"
-  file-title:
-    fontFamily: "Instrument Serif, Georgia, serif"
-    fontSize: "2.2rem"
-    fontWeight: 400
-    lineHeight: 1
-    letterSpacing: "normal"
-  body:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "clamp(0.82rem, 0.9vw, 0.94rem)"
+  headline:
+    fontFamily: "Barlow Condensed, sans-serif"
+    fontSize: "clamp(2.25rem, 4.2vw, 4.8rem)"
     fontWeight: 600
-    lineHeight: 1.5
+    lineHeight: 0.92
+    letterSpacing: "-0.035em"
+  body:
+    fontFamily: "Afacad Flux, sans-serif"
+    fontSize: "clamp(0.93rem, 1.12vw, 1.05rem)"
+    fontWeight: 610
+    lineHeight: 1.55
     letterSpacing: "normal"
   label:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "0.58rem"
-    fontWeight: 800
-    lineHeight: 1
-    letterSpacing: "0.17em"
+    fontFamily: "Afacad Flux, sans-serif"
+    fontSize: "0.68rem"
+    fontWeight: 820
+    lineHeight: 1.2
+    letterSpacing: "0.12em"
 rounded:
   square: "0px"
-  pill: "999px"
   circle: "50%"
+  pill: "999px"
 spacing:
-  xs: "8px"
-  sm: "12px"
-  md: "17px"
-  lg: "24px"
-  xl: "32px"
-  stage-edge: "clamp(24px, 4vw, 64px)"
+  xs: "0.45rem"
+  sm: "0.7rem"
+  md: "0.95rem"
+  lg: "1.25rem"
+  xl: "2rem"
+  scene-edge: "clamp(1.5rem, 6vw, 6.5rem)"
 components:
   action-primary:
-    backgroundColor: "{colors.atlas-navy}"
-    textColor: "{colors.white}"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
     typography: "{typography.label}"
     rounded: "{rounded.square}"
-    padding: "12px 15px"
-    height: "48px"
-  action-secondary:
+    padding: "0.8rem 0.95rem"
+    height: "3.1rem"
+  action-primary-hover:
+    backgroundColor: "{colors.ink-hover}"
+    textColor: "{colors.paper}"
+    typography: "{typography.label}"
+    rounded: "{rounded.square}"
+    padding: "0.8rem 0.95rem"
+    height: "3.1rem"
+  action-primary-visited:
+    backgroundColor: "{colors.paper-deep}"
+    textColor: "{colors.ink}"
+    typography: "{typography.label}"
+    rounded: "{rounded.square}"
+    padding: "0.8rem 0.95rem"
+    height: "3.1rem"
+  action-outline:
     backgroundColor: "transparent"
-    textColor: "{colors.atlas-navy}"
+    textColor: "{colors.ink}"
     typography: "{typography.label}"
     rounded: "{rounded.square}"
-    padding: "12px 15px"
-    height: "48px"
-  contact-action:
-    backgroundColor: "{colors.atlas-navy}"
-    textColor: "{colors.white}"
+    padding: "0.8rem 0.95rem"
+    height: "3.1rem"
+  evidence-sign:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.square}"
+    padding: "clamp(1.35rem, 2.2vw, 2rem)"
+    width: "min(28rem, calc(100vw - 3rem))"
+  street-directory:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink-soft}"
     typography: "{typography.label}"
     rounded: "{rounded.square}"
-    padding: "12px 17px"
-    height: "50px"
-  view-switch:
-    backgroundColor: "rgba(2, 36, 81, 0.68)"
-    textColor: "{colors.white}"
-    typography: "{typography.label}"
-    rounded: "{rounded.pill}"
-    padding: "5px 10px"
-  case-file:
-    backgroundColor: "{colors.case-paper}"
-    textColor: "{colors.record-ink}"
+    padding: "1.8rem 0.45rem 0.65rem"
+    height: "5rem"
+  dialog-surface:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.square}"
-    padding: "clamp(31px, 3vw, 44px) clamp(30px, 3.2vw, 48px) 36px"
-  atlas-rail:
-    backgroundColor: "rgba(3, 31, 70, 0.86)"
-    textColor: "{colors.white}"
-    typography: "{typography.label}"
-    rounded: "{rounded.square}"
-    padding: "11px 13px"
-    height: "64px"
-  focus-anchor:
-    backgroundColor: "{colors.case-paper}"
-    textColor: "{colors.atlas-navy}"
-    rounded: "{rounded.circle}"
-    size: "42px"
+    padding: "clamp(2rem, 4vw, 4rem)"
+    width: "min(72rem, 100%)"
 ---
 
-# Design System: Dream Evidence Atlas
+# Design System: The Remembered Street
 
 ## Overview
 
-**Creative North Star: "Proof Plotted Inside the Dream"**
+**Creative North Star: "Systems Remembered as Places"**
 
-Dream Evidence Atlas makes six production engineering records feel found inside one continuous, luminous landscape. Each station fills the viewport; monumental serif project identity lives in the image, while a clipped cream case file floats over the same place as a physical object. Navy cartography, an animated Focus Trace, numbered anchors, and the fixed atlas rail plot every claim back into the world that carries it.
+The root portfolio is an Experience-mode walk through one empty daylight Dreamcore neighborhood. Huge blue sky, rolling green ground, pastel clapboard buildings, civic signs, analog grain, mild haze, and four restrained impossibilities make the street feel familiar but remembered incorrectly. Its direction record is seed `4c597950`; finish review is `PASS`.
 
-Wonder never delays qualification. On wide animated desktop, the first viewport names Nazar Falach, his full-stack role and location, the range of work, the six verified files, availability, PulseGuard's classification and premise, and the complete first evidence record. Compact paths retain his name, the authored-work scope, PulseGuard's identity and premise, and direct Contact while intentionally collapsing secondary location, count, and availability metadata. Dream mode lets the image breathe with a compact file; Evidence mode is the default and opens the full role, stack, record, verified behaviors, and actions without leaving the atlas.
+Six verified projects become six parcels on one continuous road. Procedural Three.js supplies spatial memory and localized landmark behavior, while semantic HTML supplies every name, claim, control, link, and state. Off-white roadside signs keep professional evidence immediately legible without flattening the world into portfolio cards.
 
 **Key Characteristics:**
 
-- One full-bleed sticky atlas advances through six image stations across a six-viewport scroll track.
-- Cream case files float with clipped edges, paper layers, metal clips, NF seals, ledger rules, tilt, and directional shadow.
-- A dashed Focus Trace connects the active evidence row to a numbered landmark in every scene.
-- The fixed bottom atlas rail keeps all six cases visible and reports the active station.
-- Instrument Serif creates project-scale identity; Space Grotesk keeps proof compact, direct, and scannable.
-- Semantic records survive mobile, reduced motion, missing WebGL, and failed decorative rendering.
+- One continuous S-road connects arrival, six project stops, About, and Contact.
+- Barlow Condensed gives public-sign scale; Afacad Flux keeps evidence warm, compact, and readable.
+- Paper, navy ink, thin rules, exposed posts, and directional shadows form the civic evidence layer.
+- Project-specific landmarks explain each system before a visitor opens its full record.
+- The live surface ships no raster scenery: WebGL and CSS geometry own the street; the generated direction mock remains reference-only.
 
 ## Colors
 
-The palette gives each layer a job: cobalt carries navigation and authority, bright sky and imagery carry dream atmosphere, warm cream carries evidence, and yellow makes both progress and keyboard focus unmistakable.
+The palette pairs clear Dreamcore daylight with sober civic ink and warm paper, so wonder and evidence never compete.
 
 ### Primary
 
-- **Atlas Navy:** The main chrome, action, case-file structure, and page-ground color.
-- **Atlas Navy Deep:** The darkest underlay for scrollbars and deep environmental contrast.
-- **Depth Navy:** The wireframe atlas's documentary line color inside the decorative Three.js field.
-- **Active Blue:** Case status, evidence checks, active rules, and route geometry.
-- **Dream Sky:** The image fallback and transition ground behind all six stations.
+- **Civic Ink** (`ink`) owns copy, buttons, route state, rules, and the strongest architectural trim; **Porch Ink** (`ink-hover`) is its interactive lift.
+- **Notice Paper** (`paper`) carries identity, project evidence, About, Contact, the directory, and dialogs; **Aged Paper** (`paper-deep`) marks an already-inspected project.
 
 ### Secondary
 
-- **Incident Orange:** Reserved for PulseGuard's first exceptional incident-state check; it is never a general CTA or decoration.
-- **Focus Yellow:** The two-pixel journey progress, active rail state, text selection, and visible focus outline.
+- **Open Sky** and **Haze Sky** (`sky`, `sky-light`) create the high, quiet upper field.
+- **Remembered Grass** (`grass`, `grass-deep`, `grass-light`) layers the hills and records visited state.
+- **Parcel Peach**, **Lavender Distance**, and the five named parcel accents distinguish landmarks without becoming UI themes.
+- **Route Signal** (`signal`) halos the current stop; **Focus Yellow** (`focus`) is reserved for selection and keyboard focus.
 
 ### Neutral
 
-- **Case Paper:** The primary physical evidence surface and numbered scene anchor.
-- **Paper Depth:** The offset sheet visible behind a floating case file.
-- **Depth Cream:** The bright line target used when the decorative atlas opens in Dream mode.
-- **Record Ink:** Primary prose and metadata on paper.
-- **Muted Ink:** Secondary field labels and supporting copy.
-- **Evidence Rule:** Hairline divisions between record fields and verified checks.
-- **White:** Identity, controls, titles, trace lines, and high-contrast text over imagery.
+- **Soft Ink** (`ink-soft`) carries summaries and supporting facts.
+- **Ledger Line** (`line`) divides factual rows without boxing them into cards.
+- **Street Shadow** (`shadow`) grounds physical signs against the landscape.
 
-### Named Rules
+**The Material Assignment Rule.** Pastels describe the world; paper and ink describe evidence. Project accents identify parcels, never primary actions.
 
-**The One Signal Rule.** Incident Orange marks one exceptional operational fact; Focus Yellow marks navigation and access; Active Blue carries ordinary evidence state.
-
-**The Material Assignment Rule.** Images and sky are the dream, cream is the record, and translucent navy is interface chrome. Do not swap those responsibilities.
+**The Two-Signal Rule.** Amber marks route location and yellow marks access; neither becomes general decoration.
 
 ## Typography
 
-**Display Font:** Instrument Serif (with Georgia and serif fallback)
+**Display Font:** Barlow Condensed (with sans-serif fallback)
 
-**Body Font:** Space Grotesk (with sans-serif fallback)
+**Body Font:** Afacad Flux (with sans-serif fallback)
 
-**Character:** The display face turns each project name into a landmark rather than a card heading. The grotesk voice is compact, technical, and deliberately over-indexed on uppercase labels so roles, stacks, evidence, navigation, and actions scan like a filed record.
+**Character:** The pairing feels like a municipal wayfinding system softened by a personal memory. Condensed headings remain bold and physical; the body face makes dense engineering proof conversational rather than clinical.
 
 ### Hierarchy
 
-- **Display:** The tightly set, regular serif role for project names; keep it to roughly eight and a half characters per line over the landscape.
-- **Headline:** The regular serif role for the final contact proposition; balance it within an eleven-character measure.
-- **File Title:** The compact serif identity used only when Dream mode collapses a case file.
-- **Body:** Semibold grotesk for records and factual description, generally no wider than 68 characters.
-- **Label:** Extra-bold, tracked grotesk for classification, year, indexes, state, controls, navigation, and actions. Supporting uppercase copy may use a slightly larger optical size while preserving the same voice.
+- **Display** (600, fluid 3.2–6rem, 0.9): Nazar's identity and the largest About/Contact statements, balanced within roughly 11–12 characters.
+- **Headline** (600, fluid 2.25–4.8rem, 0.92): project names on evidence signs; dialogs may rise to the display scale.
+- **Body** (610, fluid 0.93–1.05rem, 1.55): summaries and explanatory copy, normally capped around 65–70 characters.
+- **Label** (typically 720–830, 0.58–0.73rem, tracked uppercase): actions, metadata, fact keys, loading copy, and navigation state.
 
-### Named Rules
-
-**The Proof Speaks Grotesk Rule.** Project identity and the closing proposition may use serif; facts, qualifications, controls, and actions use Space Grotesk.
+**The Public Sign Rule.** Barlow Condensed names people, places, and propositions; Afacad Flux owns facts, status, navigation, and action.
 
 ## Layout
 
-The desktop experience is one full-bleed atlas, not six split screens. A `600svh` journey drives a `100svh` sticky stage. Six absolute scenes cross-fade inside that stage as their invisible `100svh` markers pass the viewport midpoint. World copy sits near the left edge and a dimensional case file floats at the upper right; neither region owns a permanent percentage column.
+The page is a nine-stop vertical journey: arrival, six projects, About, and Contact. On desktop, ordinary project scenes span `170svh`, arrival spans `220svh`, and About/Contact span `155svh`; each contains a sticky `100svh` frame over the fixed canvas. A sign occupies one side while the road and active landmark remain readable on the other. Project signs alternate left and right, the quiet Contact action stays upper-right, and the six-cell directory stays fixed along the bottom at `5rem` high.
 
-The wide animated-desktop first viewport must qualify the work without interaction. Keep identity and location at top-left, the Dream/Evidence control centered, Contact at top-right, the concise portfolio brief below the identity, PulseGuard's name and premise in the landscape, its full evidence file at right, the Focus Trace on the house, and the six-case rail at the bottom. The two-pixel top progress line and next-case cue explain that the atlas continues. Compact desktop may omit availability, while mobile retains identity, scope, first-case premise, and Contact but hides the location and supporting brief spans.
+Scroll is guided but reversible. GSAP ScrollTrigger activates the scene crossing 48% of the viewport and publishes continuous progress; Lenis uses a `1.15` duration and `0.9` wheel multiplier. The camera holds on each parcel for half its segment before easing onward. Project inspection opens a centered evidence sheet without changing route.
 
-Evidence mode is the default. Its file is `min(38vw, 610px)` with a `430px` desktop floor and exposes role, stack, record, three verified checks, and one or two actions. Dream mode moves a smaller `min(335px, 30vw)` file to the lower right, retains index, status, title, and role, and presents an explicit Inspect evidence action. The world remains full-bleed in both states.
+At `1050px`, sign widths and the skill grid tighten. At `760px`, the composition changes rather than shrinking: sticky travel becomes in-flow frames with a `45rem` minimum, evidence signs sit above the directory, the directory becomes a horizontally snapping strip of `8.25rem` targets, and the dialog becomes a full-viewport sheet. At `420px`, fact rows and dialog lists collapse to one column.
 
-Mobile and reduced motion use the static journey. Reduced motion on wider screens renders each station as an in-flow, full-height 58/42 world-and-record pair. At `760px` and below, each world becomes a `62svh` image with a `500px` floor, followed by a nearly full-width case file overlapping it by `52px`. Full record content remains present in both Dream and Evidence modes; the header condenses, and the bottom rail becomes a `54px` numeric strip. The final contact sheet follows the six stations in normal document flow.
+Reduced motion uses native scrolling, in-flow scenes, snapped WebGL stills, and `120ms` color/opacity feedback only. Camera drift, cue animation, loop-door travel, dialog transforms, and smooth directory motion stop. Mobile keeps simplified WebGL at DPR 1 when available; both modes retain the complete CSS sky/hill/road/building fallback.
 
-**The One Atlas Rule.** Additions extend the six-station route, marker rhythm, and rail; they do not become detached grids, carousels, or route changes.
-
-**The Qualification-in-Frame-One Rule.** Wide animated desktop communicates who, what, proof, availability, and a next action. Compact layouts may collapse secondary metadata but must retain identity, work scope, first-case premise, and Contact before relying on scroll, hover, or WebGL.
+**The One Street Rule.** New work extends the road, parcel rhythm, and directory; it does not create detached grids, carousels, or a second visual world.
 
 ## Elevation & Depth
 
-Depth is physical first and atmospheric second. The case file uses imperfect clipping, a rotated backing sheet, paper wash, ledger line, metal clip, seal, perspective, and pointer-responsive tilt. The fixed rail and compact navy overlays sit closer to the glass; the closing sheet receives the deepest paper shadow.
+Depth is structural and directional. The 3D neighborhood establishes scale, haze, and camera distance; the DOM layer looks physically planted into it. Evidence signs use a leftward cast shadow (`-24px 30px 68px` in Street Shadow) and visible posts. The directory rises from the bottom (`0 -18px 42px rgba(31, 52, 61, 0.15)`), while the modal receives the strongest foreground shadow (`-30px 38px 90px rgba(3, 23, 37, 0.42)`).
 
-### Shadow Vocabulary
+**The Physical Cause Rule.** Use shadow only to explain a sign, post, fixed rail, overlay sheet, or environmental object; never add ambient card elevation.
 
-- **Floating case file** (`-24px 31px 75px rgba(0, 22, 55, 0.30)`): Lifts the evidence record off the landscape.
-- **Offset paper layer** (`-14px 20px 50px rgba(0, 22, 55, 0.18)`): Reveals a second physical sheet beneath the record.
-- **Metal clip** (`0 9px 14px rgba(42, 43, 40, 0.30)`): Grounds the illustrated clip against paper.
-- **Atlas rail** (`0 18px 52px rgba(0, 15, 43, 0.34)`): Keeps fixed navigation legible over changing imagery.
-- **Primary action** (`0 12px 28px rgba(6, 41, 91, 0.21)`): Gives the main dossier action restrained tactile lift.
-- **Closing sheet** (`23px 31px 82px rgba(0, 20, 55, 0.36)`): Places the final contact record over the exit landscape.
-
-A single lazily imported Three.js canvas adds a second atlas in shallow depth: six translucent wireframe station cards, registration nodes, and one curved route. It is fixed, masked, pointer-inert, and always behind the semantic case files. Dream mode makes it broader and cream; Evidence mode keeps it quieter, navy/blue, and biased toward the world side.
-
-**The Physical Cause Rule.** Every shadow must imply paper, metal, fixed chrome, or an interactive lift; avoid generic ambient card shadows.
-
-**The Decorative Depth Rule.** WebGL may deepen the atlas but may never own a project name, fact, navigation target, state announcement, or action.
+**The Semantic Foreground Rule.** WebGL stays fixed, pointer-inert, and `aria-hidden`; paper evidence always occupies the readable foreground.
 
 ## Shapes
 
-The system is square and documentary at interaction level, but imperfect at paper level. Buttons, rail cells, and field rules remain rectilinear. Case files and the contact sheet use subtly torn polygon edges rather than rounded rectangles. Circles are reserved for the switch thumb, stamped NF seal, route nodes, and numbered scene anchor; the Dream/Evidence housing alone uses a pill.
+Interactive geometry is rectilinear: square buttons and sheets, one-pixel blue rules, and two-pixel emphasis lines. Signboards expose narrow rectangular posts instead of floating as rounded cards. Circles are reserved for directory stops, visited dots, clouds, hills, lamps, and the distant water tower; the road and fallback landscape use deliberate polygonal or elliptical silhouettes.
 
-**The Cut Paper Rule.** Evidence may look clipped, tilted, layered, and imperfect; it must never become a soft rounded card or generic glass panel.
+**The Civic Object Rule.** Evidence should look mounted, printed, ruled, or filed—not glassy, pill-shaped, or generically rounded.
 
 ## Components
 
-### Header and Qualification Brief
+### Arrival and Evidence Signs
 
-The fixed `88px` desktop header uses a three-column grid: identity, centered view switch, and outlined Contact action. A translucent navy gradient keeps it legible without closing the sky. The wide-desktop top-left qualification brief is a compact navy field, not a card: one strong scope line plus the verified-file count and availability. Below `1180px` the availability line drops; at `760px` and below, the identity's location and all supporting brief spans drop while the name and strong scope line remain. Both the header/brief and bottom rail recede when the contact section becomes visible.
+The lower-left arrival sign leads with name, role/location, and “Six places. One remembered street.” Project signs alternate sides, add a parcel-colored top edge, expose Role and one verified roadside signal, then offer a single Inspect action. About and Contact use wider signs in the same physical language.
 
-### Dream/Evidence Switch
+### Project Dialog
 
-Use two real buttons with `aria-pressed` around a `42px × 22px` track and `14px` white thumb. The selected label reaches full opacity; the thumb crosses `20px` with the atlas ease. Dream changes presentation, never information architecture: the active file compacts on animated desktop, while static/mobile layouts retain the full semantic record.
+The paper sheet contains the complete summary, role/year/classification, description, detail rows, verified facts, technology, and truthful destinations. It opens in `360ms` from the trigger origin; the backdrop is deep translucent ink. The background becomes inert, focus enters the Close button, Tab is trapped, Escape/backdrop closes, and focus returns to the opener. On mobile it is a full-height sheet; under reduced motion it appears immediately.
 
-### Floating Case File
+### Actions and Street Directory
 
-The file header always carries padded index and truthful status. Evidence state adds Role, Stack, Record, three verified rows, and actions; active-row hover moves a blue rule and redirects the Focus Trace. A paper layer, metal clip, NF seal, red ledger line, irregular clipping, and project-specific tilt create the object. Dream state removes clip, seal, ledger, and long details, leaving a compact title/role file with an Inspect evidence button.
+Primary actions are square ink blocks at least `3.1rem` high; visited Inspect actions become Aged Paper. Outlined dialog destinations invert on hover, contact links shift along their ruled rows, and fine-pointer hover lifts eligible actions by `2px`. Every link and button receives a `3px` Focus Yellow outline with `4px` offset. The six real directory buttons expose current and visited state, an animated two-pixel route, and mobile targets `4.9rem` high.
 
-### Focus Trace
+### Procedural Landmark Field
 
-The Focus Trace is a white dashed SVG path from the active evidence-row height to the current project's factual image anchor. Animate its dash over `2.8s`, terminate it with a paper-filled node and halo, and pair it with a separate `42px` numbered paper pin. It is decorative and `aria-hidden`; in Dream mode its opacity falls to 30%, and the semantic evidence list remains the source of truth.
+PulseGuard is an awake peach watch-house with three breathing green/amber/red failure lamps. CoLab is two houses joined by one impossible raised room. Foundation is a butter civic publishing house with twin noticeboards and a hovering paper bundle. Prime Leather is a split peach/lavender workshop stitched through facade and roof. BookShelf is a blue home whose roof becomes colored book spines. Local LLM is a mint computer classroom with prepared paper stacks and ready screens that glow without implying a completed run.
 
-### Atlas Rail
+The same field carries a wrong-direction sign shadow, one floating door, paired identical clouds, and one far sidewalk loop. Motion stays local and slow. Pointer parallax is slight; inactive parcels remain visible and quiet. Mobile reduces trees, flowers, papers, stitches, books, and windows, disables antialiasing, and caps DPR at 1; desktop caps DPR at 1.35. Hidden tabs and lost WebGL contexts stop rendering, and cleanup disposes every geometry, material, render list, and renderer.
 
-The fixed bottom rail uses six equal translucent-navy cells, `64px` desktop height, thin white divisions, tabular two-digit numbers, uppercase titles, and a two-pixel internal route. The active cell turns Focus Yellow and fills its route line; every cell is a real button that scrolls to its station and reports `aria-current="step"`. Mobile hides titles but preserves six minimum-`52px` targets in a full-width `54px` strip.
+### Loader, Fallback, and Social Preview
 
-### Actions
-
-Primary evidence actions are square, navy, uppercase, and at least `48px` high; secondary actions stay transparent with one navy bottom rule. Hover lifts either action by `2px`, while the primary shadow deepens. Contact-sheet actions use the same language at `50px`. Every link and button shares a `3px` Focus Yellow outline with a `5px` offset.
-
-### Contact Sheet
-
-The final station is a centered cream sheet over the stairway-exit image. It repeats the ledger rule, clipped silhouette, serif proposition, navy actions, and factual filing line. Email, Telegram, and CV are direct destinations; no menu or animation may hide them.
-
-### Decorative Depth Field
-
-Keep the field client-only and dynamically imported. Mount it only above `760px`, without reduced motion, and when `(hover: hover) and (pointer: fine)` matches; compact, reduced-motion, and coarse-pointer paths omit the component entirely. Cap device pixel ratio at `1.35`, stop frames while the document is hidden, respond to context loss and restoration, and dispose geometries, materials, render lists, and the renderer on teardown. Import or initialization failure must leave the complete DOM atlas untouched.
-
-### Accessibility and Performance Boundaries
-
-Keep the skip link, semantic main/header/nav/article/section structure, labelled definition lists, live active-project announcement, `aria-pressed` mode state, `aria-current` rail state, and visible focus treatment. In animated atlas mode, only the active article is exposed to assistive technology and only its actions are tabbable. In static mode all six articles return to document flow. Forced-colors mode must restore borders and Canvas colors and may suppress the decorative trace and anchor. The first image is preloaded; the other full-bleed images remain Next Image assets, and no WebGL failure may block text, scrolling, rail navigation, or contact.
+The loader releases when WebGL settles, fails open after `2.2s`, and fades over `420ms`; reduced motion hides it immediately. Failure leaves a complete CSS-built poster and per-scene fallback—gradients, clipped road, hills, clouds, tower, and block-built houses—with no image request. The Open Graph card independently recreates Street-Sign Arrival through `ImageResponse`, inline SVG, and live text; it is metadata, never a raster layer in the page.
 
 ## Do's and Don'ts
 
 ### Do:
 
-- **Do** keep all six stations inside one full-bleed atlas with a persistent orientation rail.
-- **Do** fully qualify Nazar, the work range, verified-file count, availability, and first case in the wide opening viewport, then preserve identity, scope, first-case premise, and Contact on compact layouts.
-- **Do** attach every engineering claim to a semantic cream file and a project-specific scene anchor.
-- **Do** preserve the complete record in static, mobile, reduced-motion, forced-colors, and no-WebGL paths.
-- **Do** keep project facts and destinations aligned with the verified source data; distinguish prepared work from completed results.
-- **Do** treat Dream as a compact presentation state and Evidence as the full default record.
+- **Do** keep all project facts and destinations sourced from the verified project data.
+- **Do** make a system understandable as a landmark, then let semantic evidence complete the explanation.
+- **Do** preserve skip navigation, live current-stop text, `aria-current`, dialog focus management, visible focus, and forced-colors borders.
+- **Do** retain the complete journey in mobile, reduced-motion, CSS-fallback, and WebGL-failure paths.
+- **Do** keep surreal events sparse, gentle, and subordinate to wayfinding.
 
 ### Don't:
 
-- **Don't** restore the obsolete permanent 64/36 split-screen dossier layout on animated desktop.
-- **Don't** turn stations into detached cards, a conventional project grid, or six separate route pages.
-- **Don't** use Incident Orange beyond the single exceptional PulseGuard incident-state check.
-- **Don't** hide essential copy, actions, navigation, or state exclusively in imagery, hover, animation, or Three.js.
-- **Don't** apply rounded-card or glass-panel styling to evidence paper; reserve translucent glass for atlas chrome.
-- **Don't** invent customers, endorsements, benchmarks, training results, or production outcomes.
+- **Don't** ship the approved generated mock, any photograph, or any other raster as live street scenery.
+- **Don't** move names, claims, navigation, or actions into canvas-only content.
+- **Don't** turn the street into a project-card grid, sci-fi observatory, vivarium, or dashboard skin.
+- **Don't** replace square civic evidence with rounded glass panels, glow, or decorative gradients.
+- **Don't** fabricate customers, endorsements, performance outcomes, or a completed Local LLM training result.
