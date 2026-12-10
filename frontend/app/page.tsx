@@ -202,6 +202,9 @@ export default function LandingPage() {
           <p className="mt-8 max-w-lg text-sm leading-6 text-[#f2f0e8]/65">
             Each check follows the same guarded path—from validated public target to stored operational history.
           </p>
+          <Link href="/stack" className="landing-button landing-button-primary mt-8 inline-flex">
+            Stack walkthrough <ArrowRight aria-hidden="true" size={16} />
+          </Link>
         </div>
 
         <ol className="grid sm:grid-cols-2">

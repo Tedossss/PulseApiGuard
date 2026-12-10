@@ -1,0 +1,57 @@
+/* Nazar puppet — put the PNGs in /public/PAG/puppet/ */
+.np{position:relative;aspect-ratio:1252/1253;height:100%}
+.np-rig{position:relative;width:100%;height:100%;display:block}
+.np-rig img{position:absolute;display:block;transform-origin:50% 50%;transition:rotate .15s,translate .15s,scale .08s,opacity .2s}
+.np-body{transform-origin:50% 100%!important;animation:np-breathe 3.2s ease-in-out infinite}
+.np-head{position:absolute;inset:0;transform-origin:49.5% 58.7%;animation:np-headbob 3.6s ease-in-out infinite;transition:rotate .2s}
+.np-hair{transform-origin:50% 20%!important;animation:np-sway 3.6s ease-in-out .25s infinite}
+.np-eyes{position:absolute;aspect-ratio:445/186;transform-origin:50% 50%;transition:scale .08s}
+.np-eyes>img{left:0;top:0;width:100%}
+.np-pmask{position:absolute;inset:0;-webkit-mask:url(/PAG/puppet/eye_mask.png) 0 0/100% 100% no-repeat;mask:url(/PAG/puppet/eye_mask.png) 0 0/100% 100% no-repeat}
+.np-pmask img{left:0;top:0;width:100%;transition:translate .18s ease-out}
+.np-fx,.np-e-closed,.np-m-open,.np-zzz{opacity:0}
+.np-m-open{opacity:0}
+.np-closed .np-eyes{opacity:0}.np-closed .np-e-closed{opacity:1}
+.np-talkopen .np-m-gritted{opacity:0}.np-talkopen .np-m-open{opacity:1}
+.np-angry .np-bl{rotate:14deg;translate:6% 14%}.np-angry .np-br{rotate:-14deg;translate:-6% 20%}
+.np-angry .np-rig{animation:np-shake .08s linear 6}.np-angry .np-fx{opacity:1}
+.np-bonk .np-head{animation:none;rotate:-9deg}.np-bonk .np-m-gritted{opacity:0}.np-bonk .np-m-open{opacity:1}.np-bonk .np-eyes{scale:1 .55}
+.np-surprised .np-bl,.np-surprised .np-br{translate:0 -28%}.np-surprised .np-m-gritted{opacity:0}.np-surprised .np-m-open{opacity:1}.np-surprised .np-eyes{scale:1.08}
+.np-sleepy .np-head{animation:none;rotate:7deg;translate:0 1.5%}.np-sleepy .np-body{animation-duration:5.5s}.np-sleepy .np-zzz{opacity:1}.np-sleepy .np-bl,.np-sleepy .np-br{translate:0 10%}
+.np-side .np-eyes{scale:1 .72}.np-side .np-pupils{translate:6% 2.5%!important}
+.np-zzz{position:absolute;left:70%;top:10%;font:400 clamp(20px,4vw,46px) 'Gochi Hand',cursive;color:#231A15}
+.np-zzz span{display:inline-block;animation:np-zz 2.4s ease-in-out infinite}.np-zzz span:nth-child(2){animation-delay:.4s;font-size:1.2em}.np-zzz span:nth-child(3){animation-delay:.8s;font-size:1.5em}
+@keyframes np-breathe{50%{scale:1 1.015}}
+@keyframes np-headbob{0%,100%{rotate:-1.5deg}50%{rotate:2deg}}
+@keyframes np-sway{0%,100%{rotate:.8deg}50%{rotate:-.8deg}}
+@keyframes np-shake{0%{translate:-6px 0}50%{translate:6px 0}100%{translate:0 0}}
+@keyframes np-zz{0%{translate:0 10px;opacity:0}30%{opacity:1}100%{translate:8px -30px;opacity:0}}
+@media (prefers-reduced-motion:reduce){.np *{animation:none!important;transition:none!important}}
+
+.np { display:block; height:auto; width:100%; pointer-events:none; }
+.np-head,.np-eyes,.np-pmask { display:block; }
+.np-talk .np-m-open { animation:np-speak .22s steps(1,end) infinite; }
+.np-talk .np-m-gritted { animation:np-speak .22s steps(1,end) infinite; animation-delay:-.11s; }
+.np-idle .np-e-closed,.np-talk .np-e-closed { animation:np-blink 4.2s steps(1,end) infinite; }
+.np-idle .np-eyes,.np-talk .np-eyes { animation:np-eye-white 4.2s steps(1,end) infinite; }
+.np-bonk .np-cap { animation:np-cap-hop .65s ease-out both; }
+@keyframes np-speak { 0%,100% { opacity:0; } 50% { opacity:1; } }
+@keyframes np-blink { 0%,100% { opacity:0; } 96% { opacity:1; } }
+@keyframes np-eye-white { 0%,100% { opacity:1; } 96% { opacity:0; } }
+@keyframes np-cap-hop { 25% { translate:-2% -9%; rotate:-9deg; } 55% { translate:1% -3%; rotate:4deg; } }
+
+/* Hold the acting pose while the mouth articulates the line. */
+.np-skeptical .np-head { transform:rotate(-6deg); }
+.np-skeptical .np-bl { translate:0 -35%; rotate:-12deg; }
+.np-skeptical .np-br { translate:0 12%; rotate:-7deg; }
+.np-skeptical .np-eyes { scale:1 .8; }
+.np-resigned .np-head { transform:rotate(5deg) translateY(1%); }
+.np-resigned .np-eyes { scale:1 .64; }
+.np-resigned .np-bl,.np-resigned .np-br { translate:0 12%; }
+.np-proud .np-head { transform:rotate(-3deg) translateY(-1.4%); }
+.np-proud .np-br { translate:0 -22%; }
+.np-inviting .np-head { transform:rotate(5deg); }
+.np-inviting .np-bl,.np-inviting .np-br { translate:0 -24%; }
+.np-focused .np-head { transform:rotate(3deg) translateY(1%); }
+.np-focused .np-eyes { scale:1 .84; }
+.np-focused .np-pupils { transform:translate(3%,7%); }
